@@ -16,5 +16,8 @@ The goal of this project is to explore software engineering and digital health t
 - Cybersecurity
 
 ## Status
-
 🚧 Project starting
+
+## Project planning
+
+The project is currently in the planning phase.
